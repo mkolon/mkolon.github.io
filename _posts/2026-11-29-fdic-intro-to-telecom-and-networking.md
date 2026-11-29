@@ -6,7 +6,7 @@ password: depository
 ---
 This page links to resources that might be interesting or useful during class. **It's not an assignment and nothing here is required reading.** But as we move through the week, I'll post links related to class topics, assignments, and other interesting nuggets.
 
-- My email is [matt@hillvt.com](mailto:matt@hillvt.com), you can call or text me on 802 899 0704 anytime for help.
+- My email is [matt@hillvt.com](mailto:matt@hillvt.com). Call or text me on 802 899 0704 anytime for help.
 - Here's **[the class PowerPoint file](https://class.hillvt.com/assets/FDIC-ITT-Oct26.pptx)**.
 - And here is the deck of **[exercise topologies](https://class.hillvt.com/assets/Bank-Topologies.pptx)**
 
